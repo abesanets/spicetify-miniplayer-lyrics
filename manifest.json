@@ -1,0 +1,10 @@
+[
+  {
+    "name": "Spicetify Miniplayer with Lyrics",
+    "description": "Floating Document PiP miniplayer with synced lyrics, drag handle, and invisible volume control.",
+    "preview": "preview.png",
+    "main": "spicetify-miniplayer-lyrics.js",
+    "readme": "README.md",
+    "tags": ["miniplayer", "pip", "lyrics", "volume"]
+  }
+]
